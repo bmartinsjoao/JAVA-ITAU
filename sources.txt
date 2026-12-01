@@ -1,0 +1,15 @@
+src/main/java/br/com/pedidos/Item.java
+src/main/java/br/com/pedidos/Main.java
+src/main/java/br/com/pedidos/Pagamento.java
+src/main/java/br/com/pedidos/PagamentoBoleto.java
+src/main/java/br/com/pedidos/PagamentoCartao.java
+src/main/java/br/com/pedidos/PagamentoPix.java
+src/main/java/br/com/pedidos/Pedido.java
+src/main/java/br/com/pedidos/PedidoFacade.java
+src/main/java/br/com/pedidos/Recibo.java
+src/main/java/br/com/pedidos/RepositorioPedidos.java
+src/main/java/br/com/pedidos/ValidadorPedido.java
+src/main/java/br/com/pedidos/ValidarCliente.java
+src/main/java/br/com/pedidos/ValidarItens.java
+src/main/java/br/com/pedidos/ValidarPrecos.java
+src/test/java/br/com/pedidos/TestePedidos.java
